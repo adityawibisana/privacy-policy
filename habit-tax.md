@@ -1,10 +1,10 @@
 # Habit Tax Privacy Policy
 
-Last updated: 6 December 2026
+Last updated: 6 December 2026 (crash reports added)
 
 Habit Tax (Android, package `doom.scroll.dealer`) shows a tax assessment in front of the apps you choose, so you decide whether to pay, watch an ad, or go back. This policy explains what the app handles, where it goes, and what it never does.
 
-Short version: what you guard stays on your phone. Payments go through Google Play. Ads, if you choose to watch one, come from Google AdMob.
+Short version: what you guard stays on your phone. Payments go through Google Play. Ads, if you choose to watch one, come from Google AdMob. If the app crashes, a crash report goes to Firebase Crashlytics.
 
 ## What stays on your device
 
@@ -15,7 +15,7 @@ Short version: what you guard stays on your phone. Payments go through Google Pl
 | Which app is on screen (its package name), via the Accessibility service | To show the assessment over a taxable app | In memory only |
 | Filings, exemptions, time taxed and amounts paid, per app | For the daily tax return | 30 days, then deleted |
 
-None of this is sent off your device: not to the developer (there are no servers, accounts or analytics), not to Google Play, and not to the ad network. It is not backed up to the cloud. Uninstalling the app deletes it.
+None of this is sent off your device: not to the developer (there are no servers, accounts or analytics), not to Google Play, not to the ad network, and not in crash reports. It is not backed up to the cloud. Uninstalling the app deletes it.
 
 ## Accessibility service
 
@@ -34,6 +34,10 @@ Paying a tax is an in-app purchase processed by Google Play. Google handles your
 You can choose to watch a rewarded ad instead of paying. Ads are provided by Google AdMob. The Google Mobile Ads SDK runs in the app and may collect and share with Google: your device's advertising ID and app set ID, approximate location derived from your IP address, interactions with ads, and crash and diagnostic data. Google uses this to serve and measure ads and to prevent fraud. Ad requests from Habit Tax contain no app names and nothing about what you guard.
 
 Where the law requires consent (for example in the EEA, the UK and Switzerland), the app asks for it through Google's consent form before ads are requested, and offers "Ad privacy" on the home screen to change your choice. You can reset or delete your advertising ID in Android Settings → Privacy → Ads. See [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites).
+
+## Crash reports: Firebase Crashlytics
+
+When the app crashes, Google Firebase Crashlytics sends the developer a crash report: the stack trace (which part of Habit Tax's code failed), the device model, Android version, app version, free memory and disk, whether the app was in the foreground, and a random installation ID that lets crashes from one install be grouped. It contains no app names, nothing about what you guard, and nothing that identifies you. Google keeps crash reports for 90 days. See [Firebase privacy](https://firebase.google.com/support/privacy).
 
 ## Children
 
