@@ -1,6 +1,6 @@
 # Habit Tax Privacy Policy
 
-Last updated: 7 December 2026 (part-time office added)
+Last updated: 7 December 2026 (taxable periods metered by time in use)
 
 Habit Tax (Android, package `doom.scroll.dealer`) shows a tax assessment in front of the apps you choose, so you decide whether to pay, watch an ad, or go back. This policy explains what the app handles, where it goes, and what it never does.
 
@@ -12,8 +12,8 @@ Short version: what you guard stays on your phone. Payments go through Google Pl
 | --- | --- | --- |
 | The apps installed on your phone that can be launched | To let you pick taxable apps | Read when the picker opens, not stored |
 | The apps you chose and their taxable periods | To know when to show the assessment | Until you remove them or uninstall |
-| Which app is on screen (its package name), via the Accessibility service (full-time office) or Android's usage records (part-time office) | To show the assessment over a taxable app | In memory only |
-| Filings, exemptions, time taxed and amounts paid, per app | For the daily tax return | 30 days, then deleted |
+| Which app is on screen (its package name), via the Accessibility service (full-time office) or Android's usage records (part-time office) | To show the assessment over a taxable app, and to measure how long a taxable app is on screen so only time in use is taxed | In memory only |
+| Filings, exemptions, time used and amounts paid, per app | To know how much of a taxable period is left, and for the daily tax return | 30 days, then deleted |
 
 None of this is sent off your device: not to the developer (there are no servers, accounts or analytics), not to Google Play, not to the ad network, and not in crash reports. It is not backed up to the cloud. Uninstalling the app deletes it.
 
