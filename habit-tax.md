@@ -1,6 +1,6 @@
 # Habit Tax Privacy Policy
 
-Last updated: 6 December 2026 (crash reports added)
+Last updated: 7 December 2026 (part-time office added)
 
 Habit Tax (Android, package `doom.scroll.dealer`) shows a tax assessment in front of the apps you choose, so you decide whether to pay, watch an ad, or go back. This policy explains what the app handles, where it goes, and what it never does.
 
@@ -12,18 +12,18 @@ Short version: what you guard stays on your phone. Payments go through Google Pl
 | --- | --- | --- |
 | The apps installed on your phone that can be launched | To let you pick taxable apps | Read when the picker opens, not stored |
 | The apps you chose and their taxable periods | To know when to show the assessment | Until you remove them or uninstall |
-| Which app is on screen (its package name), via the Accessibility service | To show the assessment over a taxable app | In memory only |
+| Which app is on screen (its package name), via the Accessibility service (full-time office) or Android's usage records (part-time office) | To show the assessment over a taxable app | In memory only |
 | Filings, exemptions, time taxed and amounts paid, per app | For the daily tax return | 30 days, then deleted |
 
 None of this is sent off your device: not to the developer (there are no servers, accounts or analytics), not to Google Play, not to the ad network, and not in crash reports. It is not backed up to the cloud. Uninstalling the app deletes it.
 
-## Accessibility service
+## Office hours: how the app knows which app is on screen
 
-Habit Tax uses the Android Accessibility Service API only to learn which app is in the foreground. It does not read text, messages, passwords, or anything inside other apps. When a taxable app plays in a picture-in-picture window, it may close that window with the same drag gesture you would use. The app asks for your agreement on a disclosure screen before you turn the service on, and you can turn it off at any time in Settings.
+You choose one of two modes in the app's Office setup. Each asks for your agreement on a disclosure screen first, and you can switch it off at any time in Settings.
 
-## Fingerprint or screen lock
+**Full-time office: Accessibility service.** Habit Tax uses the Android Accessibility Service API only to learn which app is in the foreground. It does not read text, messages, passwords, or anything inside other apps. When a taxable app plays in a picture-in-picture window, it may close that window with the same drag gesture you would use.
 
-Before a longer taxable period, or removing a taxable app, Android asks for your fingerprint or screen lock. Android performs the check. Habit Tax only learns whether it passed and never receives fingerprint data.
+**Part-time office: usage access and display over other apps.** Instead of the Accessibility service, Habit Tax reads Android's record of which app was opened last (usage access), every few seconds while the screen is on, using only app package names. "Display over other apps" lets it show the assessment over a taxable app. While this mode runs, Android shows Habit Tax as running in the background. Nothing else from Android's usage records is kept, and none of it leaves the device.
 
 ## Payments: Google Play
 
@@ -45,7 +45,7 @@ Habit Tax is intended for adults and is not directed at children under 13 (or th
 
 ## Your choices
 
-Remove any app from the taxable list, turn the Accessibility service off, change your ad consent, or uninstall the app. Because the developer holds no data on any server, there is nothing to export or delete; data held by Google is subject to Google's own controls at [myaccount.google.com](https://myaccount.google.com/).
+Remove any app from the taxable list, turn the Accessibility service or usage access off, change your ad consent, or uninstall the app. Because the developer holds no data on any server, there is nothing to export or delete; data held by Google is subject to Google's own controls at [myaccount.google.com](https://myaccount.google.com/).
 
 ## Changes
 
