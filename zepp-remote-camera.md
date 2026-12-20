@@ -56,3 +56,5 @@ If this policy changes, the new version will be published at this address with a
 ## Contact
 
 Questions about this policy: aditya.wibisana@gmail.com
+
+About the app: [Zepp Remote Camera](https://zepp-remote-camera.pages.dev/)
