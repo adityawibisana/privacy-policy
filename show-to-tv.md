@@ -1,12 +1,20 @@
 # Show to TV Privacy Policy
 
-Last updated: 22 December 2026
+Last updated: 24 December 2026
 
 Show to TV plays the videos on your Android phone on a DLNA / UPnP smart TV on the same Wi-Fi network, with subtitles. This policy explains what happens to the information the app uses.
 
-## No account, no ads, no tracking
+## No account, no developer server
 
-Show to TV has no user accounts, no sign-in and no advertising. It contains no analytics, crash-reporting or tracking SDKs. The developer does not run a server and receives no data from the app.
+Show to TV has no user accounts and no sign-in. It contains no analytics or crash-reporting SDKs of its own. The developer does not run a server, and your videos, photos and file names are never sent to the developer.
+
+## Free use, ads and purchases
+
+The app is free for one video and three photos a day on the TV. Beyond that you can buy a monthly subscription or a one-time unlock, or choose to watch an ad.
+
+**Ads (Google AdMob).** Ads are shown only if you choose to watch one. The ad software starts when the screen offering more videos first opens. It may then collect and share with Google and its advertising partners your device's advertising ID and other device identifiers, IP address (which gives an approximate location), how you interact with ads and the app, and diagnostic information, to show and measure ads and to prevent fraud. It does not receive your videos, photos or file names. Where the law requires it, you are asked for consent first and can change your answer from the same screen. You can also reset or delete the advertising ID in Android settings. See https://policies.google.com/technologies/partner-sites and https://policies.google.com/privacy.
+
+**Purchases (Google Play).** Payments are handled by Google Play. The developer does not receive your card or payment details. The app asks Google Play on your phone what you have bought.
 
 ## Your videos stay on your home network
 
@@ -22,7 +30,7 @@ If a video has no subtitle file next to it, the app can look for one on [OpenSub
 
 - a hash of the video file (a short fingerprint computed from its size and a few bytes of its start and end; the video itself cannot be rebuilt from it);
 - the title, year, season and episode that the app reads from the file name;
-- the subtitle language (your phone's language).
+- the subtitle language (your phone's language, or the one you pick).
 
 The downloaded subtitle is saved next to the video, or inside the app's own storage if that folder is not writable. Home videos (camera recordings, messenger clips and other short clips) are never searched for. The OpenSubtitles privacy policy applies to these requests: https://www.opensubtitles.com/en/privacy
 
@@ -34,6 +42,7 @@ The following is stored only in the app's private storage on your phone:
 - where you stopped in each video, so you can continue watching;
 - the TVs you have used;
 - your settings;
+- how many videos and photos you have put on the TV today, and whether you have unlocked the app;
 - subtitles that could not be saved next to their video.
 
 You can remove all of this by clearing the app's storage in Android settings or by uninstalling the app. Subtitle files saved next to your videos stay there until you delete them.
