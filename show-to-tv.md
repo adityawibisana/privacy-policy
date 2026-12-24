@@ -2,11 +2,11 @@
 
 Last updated: 24 December 2026
 
-Show to TV plays the videos on your Android phone on a DLNA / UPnP smart TV on the same Wi-Fi network, with subtitles. This policy explains what happens to the information the app uses.
+Show to TV plays the videos on your Android phone on a DLNA / UPnP smart TV or Chromecast on the same Wi-Fi network, with subtitles. This policy explains what happens to the information the app uses.
 
 ## No account, no developer server
 
-Show to TV has no user accounts and no sign-in. It contains no analytics or crash-reporting SDKs of its own. The developer does not run a server, and your videos, photos and file names are never sent to the developer.
+Show to TV has no user accounts and no sign-in. The developer does not run a server, and your videos and photos are never sent to the developer. If the app crashes, a crash report is sent through Google; see "Crash reports" below.
 
 ## Free use, ads and purchases
 
@@ -16,6 +16,12 @@ The app is free for one video and three photos a day on the TV. Beyond that you 
 
 **Purchases (Google Play).** Payments are handled by Google Play. The developer does not receive your card or payment details. The app asks Google Play on your phone what you have bought.
 
+## Crash reports (Firebase Crashlytics)
+
+When the app crashes or stops responding, it sends a report to Firebase Crashlytics, a Google service, so the developer can find and fix the problem. A report contains what the app's code was doing at that moment, the app version, your phone's model, Android version, free memory and storage, the time, and a random ID for this installation of the app. The app also sends basic session information (that it was opened, with the app version and phone model) so the share of crash-free use can be worked out. The app does not add your name, email address, videos, photos or file names to these reports; in rare cases the error message written by Android may itself mention a file's name.
+
+Google processes these reports for the developer and deletes them after 90 days. See https://firebase.google.com/support/privacy. The random ID is removed when you uninstall the app or clear its storage.
+
 ## Your videos stay on your home network
 
 To find your videos and the subtitle files next to them, the app reads the video and subtitle files on your phone's storage (with the "All files access" or "Videos" permission, depending on the version you install).
@@ -23,6 +29,8 @@ To find your videos and the subtitle files next to them, the app reads the video
 When you cast a video, the app runs a small web server on your phone that only devices on your local Wi-Fi can reach. Your TV reads the video and its subtitles from that server. Videos are never uploaded to the internet, to the developer or to anyone else.
 
 The app finds TVs on your Wi-Fi with the standard DLNA / UPnP discovery messages, and remembers the TVs you have used so it can reach them again.
+
+Chromecasts are found and controlled with the Google Cast software of Google Play services. Google may collect information about the device and how casting is used; see https://policies.google.com/privacy. The Chromecast is given the video's title and its address on your home network, and reads the video directly from your phone.
 
 ## Subtitle search (OpenSubtitles)
 
