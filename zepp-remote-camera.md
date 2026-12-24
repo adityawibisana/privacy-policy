@@ -1,6 +1,6 @@
 # Zepp Camera Privacy Policy
 
-Last updated: 15 December 2026
+Last updated: 24 December 2026
 
 Zepp Camera lets a Zepp OS watch control the camera of an Android phone. This policy explains what happens to the information the app uses.
 
@@ -12,7 +12,7 @@ Zepp Camera has no user accounts, no sign-in and no advertising. The developer d
 
 The watch app talks to the Zepp app on your phone over Bluetooth. The Zepp app passes the watch's commands to Zepp Camera through a local connection on the phone itself (`127.0.0.1`). This connection cannot be reached from the internet or from other devices, and it is protected by a token that the watch and the phone agree on when they pair.
 
-Zepp Camera does not send anything to the internet.
+Zepp Camera does not send anything to the internet. App updates and the rating sheet are handled by the Google Play Store app, under Google's own privacy policy.
 
 ## Camera and photos
 
@@ -41,7 +41,8 @@ The following is stored only in the app's private storage:
 
 - your settings, such as the camera mode and the camera's shutter position from calibration;
 - the pairing token for your watch;
-- when the watch last connected and when the last photo was taken, to show setup progress.
+- when the watch last connected, when the last photo was taken or failed, and how many photos the watch has taken on how many days, to show setup progress and to choose when to ask for a review;
+- when the app last asked for a review or offered an update.
 
 You can remove all of this by clearing the app's storage in Android settings or by uninstalling the app.
 
