@@ -1,6 +1,6 @@
 # Habit Tax Privacy Policy
 
-Last updated: 25 December 2026 (the app no longer uses an accessibility service)
+Last updated: 26 December 2026 (the app can offer its own updates through Google Play)
 
 Habit Tax (Android, package `doom.scroll.dealer`) shows a tax assessment in front of the apps you choose, so you decide whether to pay, watch an ad, or go back. This policy explains what the app handles, where it goes, and what it never does.
 
@@ -26,6 +26,10 @@ The app asks for your agreement on a disclosure screen first, and you can switch
 ## Payments: Google Play
 
 Paying a tax is an in-app purchase processed by Google Play. Google handles your payment details under the [Google Privacy Policy](https://policies.google.com/privacy). Habit Tax receives only the purchase result it needs to open the app for its period. It does not tell Google Play which app you were paying for.
+
+## App updates: Google Play
+
+When you open Habit Tax, it asks Google Play whether a newer version exists, and may offer it to you. You can decline. Google Play uses the app's version and basic information about your device for this. Nothing about what you guard is included.
 
 ## Ads: Google AdMob
 
