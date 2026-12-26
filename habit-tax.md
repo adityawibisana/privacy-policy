@@ -1,6 +1,6 @@
 # Habit Tax Privacy Policy
 
-Last updated: 26 December 2026 (you can share a weekly return and get a weekly notice; a reminder while nothing is taxed; the app can offer its own updates through Google Play)
+Last updated: 26 December 2026 (you set the free minutes a day of each app; you can share a weekly return and get a weekly notice; a reminder while nothing is taxed; the app can offer its own updates through Google Play)
 
 Habit Tax (Android, package `doom.scroll.dealer`) shows a tax assessment in front of the apps you choose, so you decide whether to pay, watch an ad, or go back. This policy explains what the app handles, where it goes, and what it never does.
 
@@ -11,9 +11,9 @@ Short version: what you guard stays on your phone, unless you share it yourself.
 | Data | Why | Kept |
 | --- | --- | --- |
 | The apps installed on your phone that can be launched | To let you pick taxable apps | Read when the picker opens, not stored |
-| The apps you chose and their taxable periods | To know when to show the assessment | Until you remove them or uninstall |
+| The apps you chose and the free minutes a day you set for each | To know when to show the assessment | Until you remove them or uninstall |
 | Which app is on screen (its package name), via Android's usage records | To show the assessment, and a short note when little time is left, over a taxable app, and to measure how long a taxable app is on screen so only time in use is taxed | In memory only |
-| Filings, times walked away, time used and amounts paid, per app | To know how much of a taxable period is left, and for the daily and weekly tax returns | 30 days, then deleted |
+| Filings, times walked away, time used and amounts paid, per app | To know how much of the free minutes or a taxable period is left, and for the daily and weekly tax returns | 30 days, then deleted |
 | Whether you want a weekly notice | To send it, or to stop offering it | Until you uninstall |
 | The picture of the last return you shared | To hand it to the app you picked | Until the next one replaces it, or Android clears the cache |
 
