@@ -1,12 +1,12 @@
-# Show to TV Privacy Policy
+# Show on TV Privacy Policy
 
-Last updated: 24 December 2026
+Last updated: 26 December 2026
 
-Show to TV plays the videos on your Android phone on a DLNA / UPnP smart TV or Chromecast on the same Wi-Fi network, with subtitles. This policy explains what happens to the information the app uses.
+Show on TV plays the videos on your Android phone on a DLNA / UPnP smart TV or Chromecast on the same Wi-Fi network, with subtitles. This policy explains what happens to the information the app uses.
 
 ## No account, no developer server
 
-Show to TV has no user accounts and no sign-in. The developer does not run a server, and your videos and photos are never sent to the developer. If the app crashes, a crash report is sent through Google; see "Crash reports" below.
+Show on TV has no user accounts and no sign-in. The developer does not run a server, and your videos and photos are never sent to the developer. If the app crashes, a crash report is sent through Google; see "Crash reports" below.
 
 ## Free use, ads and purchases
 
@@ -57,7 +57,7 @@ You can remove all of this by clearing the app's storage in Android settings or 
 
 ## Children
 
-Show to TV is not directed at children under 13 and does not knowingly collect personal information from anyone.
+Show on TV is not directed at children under 13 and does not knowingly collect personal information from anyone.
 
 ## Changes
 
