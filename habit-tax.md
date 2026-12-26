@@ -1,6 +1,6 @@
 # Habit Tax Privacy Policy
 
-Last updated: 26 December 2026 (you can share a weekly return and get a weekly notice; the app can offer its own updates through Google Play)
+Last updated: 26 December 2026 (you can share a weekly return and get a weekly notice; a reminder while nothing is taxed; the app can offer its own updates through Google Play)
 
 Habit Tax (Android, package `doom.scroll.dealer`) shows a tax assessment in front of the apps you choose, so you decide whether to pay, watch an ad, or go back. This policy explains what the app handles, where it goes, and what it never does.
 
@@ -25,7 +25,11 @@ You can share a closed week's return as a picture. The app makes it on your phon
 
 ## Notifications
 
-A weekly notice that your return is ready is optional and off until you ask for it. Your phone makes it by itself; no server is involved. It can show how often you walked away or your time taxed, never an app's name. Turn it off under a weekly return or in Android Settings.
+Notifications are optional, and the app works without them. Your phone makes them by itself; no server is involved, and they never show an app's name.
+
+A weekly notice that your return is ready is off until you ask for it. It can show how often you walked away or your time taxed. Turn it off under a weekly return or in Android Settings.
+
+If you allow notifications and have no taxable apps, the app reminds you every seven days. Picking an app ends that, or turn it off in Android Settings.
 
 ## How the app knows which app is on screen
 
