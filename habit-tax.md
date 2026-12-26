@@ -1,10 +1,10 @@
 # Habit Tax Privacy Policy
 
-Last updated: 26 December 2026 (the app can offer its own updates through Google Play)
+Last updated: 26 December 2026 (you can share a weekly return and get a weekly notice; the app can offer its own updates through Google Play)
 
 Habit Tax (Android, package `doom.scroll.dealer`) shows a tax assessment in front of the apps you choose, so you decide whether to pay, watch an ad, or go back. This policy explains what the app handles, where it goes, and what it never does.
 
-Short version: what you guard stays on your phone. Payments go through Google Play. Ads, if you choose to watch one, come from Google AdMob. If the app crashes, a crash report goes to Firebase Crashlytics.
+Short version: what you guard stays on your phone, unless you share it yourself. Payments go through Google Play. Ads, if you choose to watch one, come from Google AdMob. If the app crashes, a crash report goes to Firebase Crashlytics.
 
 ## What stays on your device
 
@@ -13,15 +13,25 @@ Short version: what you guard stays on your phone. Payments go through Google Pl
 | The apps installed on your phone that can be launched | To let you pick taxable apps | Read when the picker opens, not stored |
 | The apps you chose and their taxable periods | To know when to show the assessment | Until you remove them or uninstall |
 | Which app is on screen (its package name), via Android's usage records | To show the assessment, and a short note when little time is left, over a taxable app, and to measure how long a taxable app is on screen so only time in use is taxed | In memory only |
-| Filings, times walked away, time used and amounts paid, per app | To know how much of a taxable period is left, and for the daily tax return | 30 days, then deleted |
+| Filings, times walked away, time used and amounts paid, per app | To know how much of a taxable period is left, and for the daily and weekly tax returns | 30 days, then deleted |
+| Whether you want a weekly notice | To send it, or to stop offering it | Until you uninstall |
+| The picture of the last return you shared | To hand it to the app you picked | Until the next one replaces it, or Android clears the cache |
 
-None of this is sent off your device: not to the developer (there are no servers, accounts or analytics), not to Google Play, not to the ad network, and not in crash reports. It is not backed up to the cloud. Uninstalling the app deletes it.
+The app sends none of this off your device: not to the developer (there are no servers, accounts or analytics), not to Google Play, not to the ad network, and not in crash reports. It is not backed up to the cloud. Uninstalling the app deletes it.
+
+## Sharing a weekly return
+
+You can share a closed week's return as a picture. The app makes it on your phone, shows you the exact picture first, and sends it only to the app or person you pick. It shows the week's dates, how often you walked away, your time taxed and, when there is one to compare, the week before's. The name of your most taxed app and the total you paid are added only if you tick them, each time. After that, the app you sent it to handles it under its own policy. Nothing is shared unless you do this.
+
+## Notifications
+
+A weekly notice that your return is ready is optional and off until you ask for it. Your phone makes it by itself; no server is involved. It can show how often you walked away or your time taxed, never an app's name. Turn it off under a weekly return or in Android Settings.
 
 ## How the app knows which app is on screen
 
 The app asks for your agreement on a disclosure screen first, and you can switch its access off at any time in Settings.
 
-**Usage access and display over other apps.** Habit Tax reads Android's record of which app was opened last (usage access), every few seconds while the screen is on, using only app package names. "Display over other apps" lets it show the assessment, and a short note when little time is left, over a taxable app. While it is on duty, Android shows Habit Tax as running in the background. Nothing else from Android's usage records is kept, and none of it leaves the device.
+**Usage access and display over other apps.** Habit Tax reads Android's record of which app was opened last (usage access), every few seconds while the screen is on, using only app package names. "Display over other apps" lets it show the assessment, and a short note when little time is left, over a taxable app. While it is on duty, Android shows Habit Tax as running in the background. Nothing else from Android's usage records is kept, and the app sends none of it off the device.
 
 ## Payments: Google Play
 
@@ -47,7 +57,7 @@ Habit Tax is intended for adults and is not directed at children under 13 (or th
 
 ## Your choices
 
-Remove any app from the taxable list, turn usage access off, change your ad consent, or uninstall the app. Because the developer holds no data on any server, there is nothing to export or delete; data held by Google is subject to Google's own controls at [myaccount.google.com](https://myaccount.google.com/).
+Remove any app from the taxable list, turn usage access off, change your ad consent, turn the weekly notice off, or uninstall the app. Because the developer holds no data on any server, there is nothing to export or delete; data held by Google is subject to Google's own controls at [myaccount.google.com](https://myaccount.google.com/).
 
 ## Changes
 
