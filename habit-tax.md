@@ -1,6 +1,6 @@
 # Habit Tax Privacy Policy
 
-Last updated: 26 December 2026 (you set the free minutes a day of each app; you can share a weekly return and get a weekly notice; a reminder while nothing is taxed; the app can offer its own updates through Google Play)
+Last updated: 27 December 2026 (more optional notifications, fewer reminders; you set the free minutes a day of each app; you can share a weekly return and get a weekly notice; a reminder while nothing is taxed; the app can offer its own updates through Google Play)
 
 Habit Tax (Android, package `doom.scroll.dealer`) shows a tax assessment in front of the apps you choose, so you decide whether to pay, watch an ad, or go back. This policy explains what the app handles, where it goes, and what it never does.
 
@@ -14,7 +14,7 @@ Short version: what you guard stays on your phone, unless you share it yourself.
 | The apps you chose and the free minutes a day you set for each | To know when to show the assessment | Until you remove them or uninstall |
 | Which app is on screen (its package name), via Android's usage records | To show the assessment, and a short note when little time is left, over a taxable app, and to measure how long a taxable app is on screen so only time in use is taxed | In memory only |
 | Filings, times walked away, time used and amounts paid, per app | To know how much of the free minutes or a taxable period is left, and for the daily and weekly tax returns | 30 days, then deleted |
-| Whether you want a weekly notice | To send it, or to stop offering it | Until you uninstall |
+| Whether you want a weekly notice, which notices were sent, and since when the app has been on duty | To send each notice once, and only when it is true | Until you uninstall |
 | The picture of the last return you shared | To hand it to the app you picked | Until the next one replaces it, or Android clears the cache |
 
 The app sends none of this off your device: not to the developer (there are no servers, accounts or analytics), not to Google Play, not to the ad network, and not in crash reports. It is not backed up to the cloud. Uninstalling the app deletes it.
@@ -27,9 +27,13 @@ You can share a closed week's return as a picture. The app makes it on your phon
 
 Notifications are optional, and the app works without them. Your phone makes them by itself; no server is involved, and they never show an app's name.
 
-A weekly notice that your return is ready is off until you ask for it. It can show how often you walked away or your time taxed. Turn it off under a weekly return or in Android Settings.
+A weekly notice that your return is ready is off until you ask for it, under a weekly return or on the home screen. It can show how often you walked away, your time taxed, how that compares with the week before, or that nothing was filed. Turn it off under a weekly return or in Android Settings.
 
-If you allow notifications and have no taxable apps, the app reminds you every seven days. Picking an app ends that, or turn it off in Android Settings.
+If you allow notifications, the app can also send these. Turn any of them off in Android Settings.
+
+- That the office has closed, because usage access or display over other apps was turned off while you have taxable apps: at once, and once more three days later unless you open the app.
+- One notice the morning after your first filing or walk away, in your first week.
+- A reminder while you have no taxable apps: after 7, 14 and 30 days, then no more. Picking an app ends it.
 
 ## How the app knows which app is on screen
 
