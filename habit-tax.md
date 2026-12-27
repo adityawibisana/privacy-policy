@@ -1,6 +1,6 @@
 # Habit Tax Privacy Policy
 
-Last updated: 27 December 2026 (more optional notifications, fewer reminders; you set the free minutes a day of each app; you can share a weekly return and get a weekly notice; a reminder while nothing is taxed; the app can offer its own updates through Google Play)
+Last updated: 27 December 2026 (certificates you can share; more optional notifications, fewer reminders; you set the free minutes a day of each app; you can share a weekly return and get a weekly notice; a reminder while nothing is taxed; the app can offer its own updates through Google Play)
 
 Habit Tax (Android, package `doom.scroll.dealer`) shows a tax assessment in front of the apps you choose, so you decide whether to pay, watch an ad, or go back. This policy explains what the app handles, where it goes, and what it never does.
 
@@ -20,6 +20,8 @@ Short version: what you guard stays on your phone, unless you share it yourself.
 The app sends none of this off your device: not to the developer (there are no servers, accounts or analytics), not to Google Play, not to the ad network, and not in crash reports. It is not backed up to the cloud. Uninstalling the app deletes it.
 
 ## Sharing a weekly return
+
+You can also share a certificate for walking away, or a card for a week with nothing to tax or less time taxed than the week before. These show a number and Otis, never an app name or an amount. The app keeps a running count of your walk aways for this, a number only, until you uninstall.
 
 You can share a closed week's return as a picture. The app makes it on your phone, shows you the exact picture first, and sends it only to the app or person you pick. It shows the week's dates, how often you walked away, your time taxed and, when there is one to compare, the week before's. The name of your most taxed app and the total you paid are added only if you tick them, each time. After that, the app you sent it to handles it under its own policy. Nothing is shared unless you do this.
 
