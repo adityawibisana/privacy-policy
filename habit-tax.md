@@ -33,7 +33,7 @@ A weekly notice that your return is ready is off until you ask for it, under a w
 
 If you allow notifications, the app can also send these. Turn any of them off in Android Settings.
 
-- That the office has closed, because usage access or display over other apps was turned off while you have taxable apps: at once, and once more three days later unless you open the app.
+- That Otis had to stop, because usage access or display over other apps was turned off while you have taxable apps: at once, and once more three days later unless you open the app.
 - One notice the morning after your first filing or walk away, in your first week.
 - A reminder while you have no taxable apps: after 7, 14 and 30 days, then no more. Picking an app ends it.
 
